@@ -5,6 +5,9 @@
   "brackets": [
     ["(", ")"]
   ],
+  "colorizedBracketPairs": [
+    ["(", ")"]
+  ],
   "autoClosingPairs": [
     { "open": "(", "close": ")" },
     { "open": "\"", "close": "\"", "notIn": ["string", "comment"] }

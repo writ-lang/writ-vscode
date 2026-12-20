@@ -178,6 +178,12 @@
           "markdownDescription": "Path to the `writ-lsp` language server executable.\n\nA **relative** path is resolved against each open workspace folder, so the default finds the server built by `make build` in a checkout of the writ repository. If no workspace folder has it, `writ-lsp` is looked up on `PATH` — which is what an opam pin of writ or a release tarball provides, and is how this extension works without a checkout.\n\nAn **absolute** path is used exactly as given and nothing else is tried."
         }
       }
+    },
+    "configurationDefaults": {
+      "[writ]": {
+        "editor.bracketPairColorization.enabled": true,
+        "editor.guides.bracketPairs": "active"
+      }
     }
   },
   "dependencies": {
