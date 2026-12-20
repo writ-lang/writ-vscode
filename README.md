@@ -36,7 +36,7 @@ build a package and install that:
 
 ```console
 $ scripts/package-extension.sh
-$ code --install-extension writ-0.1.0.vsix
+$ code --install-extension writ-0.4.0.vsix
 ```
 
 ## Settings

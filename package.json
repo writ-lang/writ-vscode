@@ -2,7 +2,7 @@
   "name": "writ",
   "displayName": "Writ",
   "description": "Authoring support for Writ — model a rule-governed world; get every consequence back, with the route — over .writ models, .claims question files and .rules derivations: diagnostics, outline, hover and completion, served by the language's own OCaml server.",
-  "version": "0.1.0",
+  "version": "0.4.0",
   "publisher": "writ",
   "private": true,
   "engines": {
